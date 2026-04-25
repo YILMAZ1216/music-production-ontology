@@ -1,0 +1,766 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="urn:webprotege:ontology:bc9e654c-55d2-4863-bd9d-a548bf2dca1f"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="urn:webprotege:ontology:bc9e654c-55d2-4863-bd9d-a548bf2dca1f">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R75GZgUBUnD8lg0eZhs9EkV"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7RCiPMYVR1RCmy1vJ3R5zd"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R90NxrR6lVfGCHgCyPHZsOC"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBmwClgKzPt88XVbRDnBMvF"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBnGGo4CQ9dXfyW4FtzYnvj"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCC3qz3ZlNyoDvMmjzW5XGM"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCHxsqLKdieUKMLRpSrhhrs"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RDIAhepRJ8P3Rl6EyclytHz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RxDw600VMiGV6iLfNEAmXc"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX"/>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh"/>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn"/>
+        <Class IRI="http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW"/>
+        <Class IRI="http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN"/>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE"/>
+        <Class IRI="http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk"/>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt"/>
+        <Class IRI="http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y"/>
+        <Class IRI="http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV"/>
+        <Class IRI="http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh"/>
+        <Class IRI="http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R75GZgUBUnD8lg0eZhs9EkV"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R7RCiPMYVR1RCmy1vJ3R5zd"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/R90NxrR6lVfGCHgCyPHZsOC"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBmwClgKzPt88XVbRDnBMvF"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RBnGGo4CQ9dXfyW4FtzYnvj"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCC3qz3ZlNyoDvMmjzW5XGM"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RCHxsqLKdieUKMLRpSrhhrs"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RDIAhepRJ8P3Rl6EyclytHz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF"/>
+        <NamedIndividual IRI="http://webprotege.stanford.edu/RxDw600VMiGV6iLfNEAmXc"/>
+    </ClassAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq"/>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq"/>
+        <Class IRI="http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1"/>
+        <Class IRI="http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq"/>
+        <Class IRI="http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU"/>
+    </ObjectPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94</IRI>
+        <Literal>Bass sounds occupying the middle frequency range, providing warmth and body to a mix</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94</IRI>
+        <Literal xml:lang="en">MidBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX</IRI>
+        <Literal>Digital artifacts and error sounds used as creative elements in electronic music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX</IRI>
+        <Literal xml:lang="en">Glitch</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R75GZgUBUnD8lg0eZhs9EkV</IRI>
+        <Literal xml:lang="en">Roland_TR808</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh</IRI>
+        <Literal>A broadband audio signal containing multiple frequencies used for texture and atmosphere in music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh</IRI>
+        <Literal xml:lang="en">Noise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7RCiPMYVR1RCmy1vJ3R5zd</IRI>
+        <Literal xml:lang="en">Moog_Minimoog</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj</IRI>
+        <Literal xml:lang="en">complementsWith</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js</IRI>
+        <Literal>A stringed instrument with six strings used for melody, harmony and rhythm in music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js</IRI>
+        <Literal xml:lang="en">Guitar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn</IRI>
+        <Literal>A detuned distorted bass sound originating from jungle and drum and bass music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn</IRI>
+        <Literal xml:lang="en">ReeseBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW</IRI>
+        <Literal>A hi-hat sound produced when the cymbals are open, creating a longer sustained sound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW</IRI>
+        <Literal xml:lang="en">OpenHiHat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh</IRI>
+        <Literal>Wind instruments made of brass that produce sound through lip vibration into a mouthpiece</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh</IRI>
+        <Literal xml:lang="en">Brass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs</IRI>
+        <Literal>A bass sound generated by synthesizers, widely used in electronic and pop music production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs</IRI>
+        <Literal xml:lang="en">SynthBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO</IRI>
+        <Literal>A percussion instrument filled with beads or seeds that produces a rattling sound when shaken</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO</IRI>
+        <Literal xml:lang="en">Shaker</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU</IRI>
+        <Literal>Low-frequency string instruments used to provide harmonic and rhythmic foundation in music production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU</IRI>
+        <Literal xml:lang="en">Bass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R90NxrR6lVfGCHgCyPHZsOC</IRI>
+        <Literal xml:lang="en">Roland_TR909_Kick</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK</IRI>
+        <Literal>Bass sounds characterized by higher frequency ranges within the bass spectrum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK</IRI>
+        <Literal xml:lang="en">HighBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN</IRI>
+        <Literal>A sound effect that gradually increases in pitch or intensity to build tension before a drop</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN</IRI>
+        <Literal xml:lang="en">Riser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE</IRI>
+        <Literal>A bass sound derived from the Roland TR-808 drum machine, iconic in hip-hop and trap music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE</IRI>
+        <Literal xml:lang="en">808Bass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT</IRI>
+        <Literal>A percussive sound mimicking a hand clap, widely used in electronic and hip-hop music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT</IRI>
+        <Literal xml:lang="en">Clap</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1</IRI>
+        <Literal>Musical instruments used to create melodies and harmonies in music production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1</IRI>
+        <Literal xml:lang="en">Instrument</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z</IRI>
+        <Literal>Percussion instruments that produce rhythmic sounds by being struck, fundamental to beat-making</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z</IRI>
+        <Literal xml:lang="en">Drum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk</IRI>
+        <Literal>Background atmospheric sounds used to create mood and space in music productions</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk</IRI>
+        <Literal xml:lang="en">Ambient</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1</IRI>
+        <Literal xml:lang="en">hasSubSound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBmwClgKzPt88XVbRDnBMvF</IRI>
+        <Literal xml:lang="en">Fender_Precision</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBnGGo4CQ9dXfyW4FtzYnvj</IRI>
+        <Literal xml:lang="en">ReverseRiser</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCC3qz3ZlNyoDvMmjzW5XGM</IRI>
+        <Literal xml:lang="en">WhiteNoise</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCHxsqLKdieUKMLRpSrhhrs</IRI>
+        <Literal xml:lang="en">Roland_TR909_Snare</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv</IRI>
+        <Literal>A bass guitar that produces sound through electronic amplification</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv</IRI>
+        <Literal xml:lang="en">ElectricBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt</IRI>
+        <Literal>A powerful sudden sound used to emphasize transitions and drops in music production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt</IRI>
+        <Literal xml:lang="en">Impact</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU</IRI>
+        <Literal>An upright bass instrument that produces sound acoustically without electronic amplification</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU</IRI>
+        <Literal xml:lang="en">AcousticBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6</IRI>
+        <Literal>A small drum with metal jingles around the edge, played by shaking or striking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6</IRI>
+        <Literal xml:lang="en">Tambourine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd</IRI>
+        <Literal>A sharp cracking drum sound used to define the backbeat, typically on beats 2 and 4</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd</IRI>
+        <Literal xml:lang="en">snare</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDIAhepRJ8P3Rl6EyclytHz</IRI>
+        <Literal xml:lang="en">Gibson_Les_Paul</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF</IRI>
+        <Literal>A keyboard instrument that produces sound by striking strings with hammers when keys are pressed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF</IRI>
+        <Literal xml:lang="en">piano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI</IRI>
+        <Literal>Electronic instruments that generate audio signals to create a wide variety of sounds</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI</IRI>
+        <Literal xml:lang="en">Synth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT</IRI>
+        <Literal>A cymbal instrument used to keep time and add rhythm to drum patterns</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT</IRI>
+        <Literal xml:lang="en">hi-hat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y</IRI>
+        <Literal>A bass sound processed with distortion effects to create a gritty aggressive tone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y</IRI>
+        <Literal xml:lang="en">DistortedBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK</IRI>
+        <Literal>Electronic instruments that generate audio signals to create a wide variety of sounds</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK</IRI>
+        <Literal xml:lang="en">String</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX</IRI>
+        <Literal>A drum sound produced by hitting the rim and head of a drum simultaneously</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX</IRI>
+        <Literal xml:lang="en">Rimshot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5</IRI>
+        <Literal>A tall narrow drum of African origin played with the hands, common in Latin music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5</IRI>
+        <Literal xml:lang="en">Conga</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8</IRI>
+        <Literal>A pair of small hand drums of Afro-Cuban origin used for rhythmic accompaniment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8</IRI>
+        <Literal xml:lang="en">Bongo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk</IRI>
+        <Literal>Extremely low frequency bass sounds felt more than heard, foundational in electronic music</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk</IRI>
+        <Literal xml:lang="en">SubBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD</IRI>
+        <Literal>Non-musical audio elements used to add texture, atmosphere and depth to music productions</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD</IRI>
+        <Literal xml:lang="en">SFX (Sound Effects)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV</IRI>
+        <Literal>A bass sound created by plucking strings, producing a sharp and defined low-frequency tone</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV</IRI>
+        <Literal xml:lang="en">PluckBass</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK</IRI>
+        <Literal>A bass drum sound fundamental to rhythm in music production</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK</IRI>
+        <Literal xml:lang="en">kick</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq</IRI>
+        <Literal xml:lang="en">usedIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh</IRI>
+        <Literal>A hi-hat sound produced when the two cymbals are pressed together, creating a short tight sound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh</IRI>
+        <Literal xml:lang="en">ClosedHiHat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RxDw600VMiGV6iLfNEAmXc</IRI>
+        <Literal xml:lang="en">Steinway_D274</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+

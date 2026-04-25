@@ -1,0 +1,6 @@
+Bass, AcousticBass, ElectricBass, HighBass, PluckBass, MidBass, DistortedBass, ReeseBass, SubBass, 808Bass, SynthBass
+Drum, kick, snare, clap, hi-hat, ClosedHiHat, OpenHiHat, Bongo, Conga, Rimshot, Shaker, Tambourine
+Instrument, Brass, Guitar, String, Synth, piano
+SFX, Ambient, Glitch, Impact, Noise, Riser
+Object Properties: usedIn, hasSubSound, complementsWith
+Individuals: Roland_TR808, Moog_Minimoog, Fender_Precision, Roland_TR909_Kick, Roland_TR909_Snare, Gibson_Les_Paul, Steinway_D274, WhiteNoise, ReverseRiser

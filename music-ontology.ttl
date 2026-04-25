@@ -1,0 +1,342 @@
+@prefix : <urn:webprotege:ontology:bc9e654c-55d2-4863-bd9d-a548bf2dca1f#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <urn:webprotege:ontology:bc9e654c-55d2-4863-bd9d-a548bf2dca1f> .
+
+<urn:webprotege:ontology:bc9e654c-55d2-4863-bd9d-a548bf2dca1f> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj
+<http://webprotege.stanford.edu/R7cfnxbV398Ll6UmhqjNATj> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:label "complementsWith"@en .
+
+
+###  http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1
+<http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:label "hasSubSound"@en .
+
+
+###  http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq
+<http://webprotege.stanford.edu/RnmvdiN7Z1PWgqzu9paUPq> rdf:type owl:ObjectProperty ;
+                                                        rdfs:subPropertyOf <http://webprotege.stanford.edu/RBZCBKCVRAh9qw8RosSGqL1> ;
+                                                        rdfs:domain <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                        rdfs:range <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                        rdfs:label "usedIn"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94
+<http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                        rdfs:comment "Bass sounds occupying the middle frequency range, providing warmth and body to a mix"^^xsd:string ;
+                                                        rdfs:label "MidBass"@en .
+
+
+###  http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX
+<http://webprotege.stanford.edu/R74ezvNJupI4gvalG2kwHyX> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> ;
+                                                         rdfs:comment "Digital artifacts and error sounds used as creative elements in electronic music"^^xsd:string ;
+                                                         rdfs:label "Glitch"@en .
+
+
+###  http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh
+<http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> ;
+                                                         rdfs:comment "A broadband audio signal containing multiple frequencies used for texture and atmosphere in music"^^xsd:string ;
+                                                         rdfs:label "Noise"@en .
+
+
+###  http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js
+<http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                         rdfs:comment "A stringed instrument with six strings used for melody, harmony and rhythm in music"^^xsd:string ;
+                                                         rdfs:label "Guitar"@en .
+
+
+###  http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn
+<http://webprotege.stanford.edu/R8cwqRADCWzOyNFwVIRwezn> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94> ;
+                                                         rdfs:comment "A detuned distorted bass sound originating from jungle and drum and bass music"^^xsd:string ;
+                                                         rdfs:label "ReeseBass"@en .
+
+
+###  http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW
+<http://webprotege.stanford.edu/R8iFWl4YSfIPksXZQUhDgmW> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT> ;
+                                                         rdfs:comment "A hi-hat sound produced when the cymbals are open, creating a longer sustained sound"^^xsd:string ;
+                                                         rdfs:label "OpenHiHat"@en .
+
+
+###  http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh
+<http://webprotege.stanford.edu/R8if3KgLaFMgroMsCD2FkBh> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                         rdfs:comment "Wind instruments made of brass that produce sound through lip vibration into a mouthpiece"^^xsd:string ;
+                                                         rdfs:label "Brass"@en .
+
+
+###  http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs
+<http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                         rdfs:comment "A bass sound generated by synthesizers, widely used in electronic and pop music production"^^xsd:string ;
+                                                         rdfs:label "SynthBass"@en .
+
+
+###  http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO
+<http://webprotege.stanford.edu/R8wVxGFUyOPofSJA8tg1VAO> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:comment "A percussion instrument filled with beads or seeds that produces a rattling sound when shaken"^^xsd:string ;
+                                                         rdfs:label "Shaker"@en .
+
+
+###  http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU
+<http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> rdf:type owl:Class ;
+                                                         rdfs:comment "Low-frequency string instruments used to provide harmonic and rhythmic foundation in music production"^^xsd:string ;
+                                                         rdfs:label "Bass"@en .
+
+
+###  http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK
+<http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                         rdfs:comment "Bass sounds characterized by higher frequency ranges within the bass spectrum"^^xsd:string ;
+                                                         rdfs:label "HighBass"@en .
+
+
+###  http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN
+<http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> ;
+                                                         rdfs:comment "A sound effect that gradually increases in pitch or intensity to build tension before a drop"^^xsd:string ;
+                                                         rdfs:label "Riser"@en .
+
+
+###  http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE
+<http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk> ;
+                                                         rdfs:comment "A bass sound derived from the Roland TR-808 drum machine, iconic in hip-hop and trap music"^^xsd:string ;
+                                                         rdfs:label "808Bass"@en .
+
+
+###  http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT
+<http://webprotege.stanford.edu/R9m4Dk58fi7Xqnl1ru1FUiT> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:comment "A percussive sound mimicking a hand clap, widely used in electronic and hip-hop music"^^xsd:string ;
+                                                         rdfs:label "Clap"@en .
+
+
+###  http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1
+<http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> rdf:type owl:Class ;
+                                                         rdfs:comment "Musical instruments used to create melodies and harmonies in music production"^^xsd:string ;
+                                                         rdfs:label "Instrument"@en .
+
+
+###  http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z
+<http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> rdf:type owl:Class ;
+                                                         rdfs:comment "Percussion instruments that produce rhythmic sounds by being struck, fundamental to beat-making"^^xsd:string ;
+                                                         rdfs:label "Drum"@en .
+
+
+###  http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk
+<http://webprotege.stanford.edu/RB4yAkl8SWzghEc7NUuuxjk> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> ;
+                                                         rdfs:comment "Background atmospheric sounds used to create mood and space in music productions"^^xsd:string ;
+                                                         rdfs:label "Ambient"@en .
+
+
+###  http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv
+<http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                         rdfs:comment "A bass guitar that produces sound through electronic amplification"^^xsd:string ;
+                                                         rdfs:label "ElectricBass"@en .
+
+
+###  http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt
+<http://webprotege.stanford.edu/RCnOPuTo8Nq1mzOBdJaOnwt> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> ;
+                                                         rdfs:comment "A powerful sudden sound used to emphasize transitions and drops in music production"^^xsd:string ;
+                                                         rdfs:label "Impact"@en .
+
+
+###  http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU
+<http://webprotege.stanford.edu/RCvDuI2xgM3frquw0iXKByU> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                         rdfs:comment "An upright bass instrument that produces sound acoustically without electronic amplification"^^xsd:string ;
+                                                         rdfs:label "AcousticBass"@en .
+
+
+###  http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6
+<http://webprotege.stanford.edu/RCznSnCwNKuCTwK4nwhf1M6> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:comment "A small drum with metal jingles around the edge, played by shaking or striking"^^xsd:string ;
+                                                         rdfs:label "Tambourine"@en .
+
+
+###  http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd
+<http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:comment "A sharp cracking drum sound used to define the backbeat, typically on beats 2 and 4"^^xsd:string ;
+                                                         rdfs:label "snare"@en .
+
+
+###  http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF
+<http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                         rdfs:comment "A keyboard instrument that produces sound by striking strings with hammers when keys are pressed"^^xsd:string ;
+                                                         rdfs:label "piano"@en .
+
+
+###  http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI
+<http://webprotege.stanford.edu/RDPkIoPKS4RzkZl0zlwDXAI> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                         rdfs:comment "Electronic instruments that generate audio signals to create a wide variety of sounds"^^xsd:string ;
+                                                         rdfs:label "Synth"@en .
+
+
+###  http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT
+<http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                         rdfs:comment "A cymbal instrument used to keep time and add rhythm to drum patterns"^^xsd:string ;
+                                                         rdfs:label "hi-hat"@en .
+
+
+###  http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y
+<http://webprotege.stanford.edu/RGWr5sPF2ekGBvJYR2f66y> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R47FRVooRBeGqqyQhMUA94> ;
+                                                        rdfs:comment "A bass sound processed with distortion effects to create a gritty aggressive tone"^^xsd:string ;
+                                                        rdfs:label "DistortedBass"@en .
+
+
+###  http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK
+<http://webprotege.stanford.edu/RJdsSJKelTUI5iE5SubCbK> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R9qilsw2K1jCL5slgd7hCx1> ;
+                                                        rdfs:comment "Electronic instruments that generate audio signals to create a wide variety of sounds"^^xsd:string ;
+                                                        rdfs:label "String"@en .
+
+
+###  http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX
+<http://webprotege.stanford.edu/RKpBmo71ZFzbI30wgVxjhX> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                        rdfs:comment "A drum sound produced by hitting the rim and head of a drum simultaneously"^^xsd:string ;
+                                                        rdfs:label "Rimshot"@en .
+
+
+###  http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5
+<http://webprotege.stanford.edu/RMtywmNnCNKGruVFA15Xq5> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                        rdfs:comment "A tall narrow drum of African origin played with the hands, common in Latin music"^^xsd:string ;
+                                                        rdfs:label "Conga"@en .
+
+
+###  http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8
+<http://webprotege.stanford.edu/RPDJ96kah28hNLOvufS9q8> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                        rdfs:comment "A pair of small hand drums of Afro-Cuban origin used for rhythmic accompaniment"^^xsd:string ;
+                                                        rdfs:label "Bongo"@en .
+
+
+###  http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk
+<http://webprotege.stanford.edu/RROQz32PbWV8e8Rlwnflwk> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R8xx8Fnxh9jr0NwQTbGfxhU> ;
+                                                        rdfs:comment "Extremely low frequency bass sounds felt more than heard, foundational in electronic music"^^xsd:string ;
+                                                        rdfs:label "SubBass"@en .
+
+
+###  http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD
+<http://webprotege.stanford.edu/RbH8i10xqKGMh6Sfrw2bzD> rdf:type owl:Class ;
+                                                        rdfs:comment "Non-musical audio elements used to add texture, atmosphere and depth to music productions"^^xsd:string ;
+                                                        rdfs:label "SFX (Sound Effects)"@en .
+
+
+###  http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV
+<http://webprotege.stanford.edu/RkpmDBSjM8lJOf5b7khlYV> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/R94uowNkEgnb11zd2XxC6IK> ;
+                                                        rdfs:comment "A bass sound created by plucking strings, producing a sharp and defined low-frequency tone"^^xsd:string ;
+                                                        rdfs:label "PluckBass"@en .
+
+
+###  http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK
+<http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RB2YQaX0l0JlKf1uNLx8j4z> ;
+                                                        rdfs:comment "A bass drum sound fundamental to rhythm in music production"^^xsd:string ;
+                                                        rdfs:label "kick"@en .
+
+
+###  http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh
+<http://webprotege.stanford.edu/RwOhORFTOOlmyXfHoqFjuh> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RDbTAvfElmATkXxvM3gzzVT> ;
+                                                        rdfs:comment "A hi-hat sound produced when the two cymbals are pressed together, creating a short tight sound"^^xsd:string ;
+                                                        rdfs:label "ClosedHiHat"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://webprotege.stanford.edu/R75GZgUBUnD8lg0eZhs9EkV
+<http://webprotege.stanford.edu/R75GZgUBUnD8lg0eZhs9EkV> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R9AulwaxMZIEb2aUlYcGFRE> ;
+                                                         rdfs:label "Roland_TR808"@en .
+
+
+###  http://webprotege.stanford.edu/R7RCiPMYVR1RCmy1vJ3R5zd
+<http://webprotege.stanford.edu/R7RCiPMYVR1RCmy1vJ3R5zd> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R8lE5vQVWjTzAnxLRiogaPs> ;
+                                                         rdfs:label "Moog_Minimoog"@en .
+
+
+###  http://webprotege.stanford.edu/R90NxrR6lVfGCHgCyPHZsOC
+<http://webprotege.stanford.edu/R90NxrR6lVfGCHgCyPHZsOC> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RmOt0DZrxvWdfJRM57zwiK> ;
+                                                         rdfs:label "Roland_TR909_Kick"@en .
+
+
+###  http://webprotege.stanford.edu/RBmwClgKzPt88XVbRDnBMvF
+<http://webprotege.stanford.edu/RBmwClgKzPt88XVbRDnBMvF> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCYFhFi6Gd0yRlXBjDaSUiv> ;
+                                                         rdfs:label "Fender_Precision"@en .
+
+
+###  http://webprotege.stanford.edu/RBnGGo4CQ9dXfyW4FtzYnvj
+<http://webprotege.stanford.edu/RBnGGo4CQ9dXfyW4FtzYnvj> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R96oWKpWMaq2uTqBrJckEVN> ;
+                                                         rdfs:label "ReverseRiser"@en .
+
+
+###  http://webprotege.stanford.edu/RCC3qz3ZlNyoDvMmjzW5XGM
+<http://webprotege.stanford.edu/RCC3qz3ZlNyoDvMmjzW5XGM> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R79oe6ZdrVqHBOyfiuopKCh> ;
+                                                         rdfs:label "WhiteNoise"@en .
+
+
+###  http://webprotege.stanford.edu/RCHxsqLKdieUKMLRpSrhhrs
+<http://webprotege.stanford.edu/RCHxsqLKdieUKMLRpSrhhrs> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RDDnsU7ozfFrpek8IJgRzcd> ;
+                                                         rdfs:label "Roland_TR909_Snare"@en .
+
+
+###  http://webprotege.stanford.edu/RDIAhepRJ8P3Rl6EyclytHz
+<http://webprotege.stanford.edu/RDIAhepRJ8P3Rl6EyclytHz> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R7x3RihLTWip5xoTbS0L1Js> ;
+                                                         rdfs:label "Gibson_Les_Paul"@en .
+
+
+###  http://webprotege.stanford.edu/RxDw600VMiGV6iLfNEAmXc
+<http://webprotege.stanford.edu/RxDw600VMiGV6iLfNEAmXc> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/RDKnkLAImvfWeJvEt0LKUxF> ;
+                                                        rdfs:label "Steinway_D274"@en .
+
+
+###  Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi
